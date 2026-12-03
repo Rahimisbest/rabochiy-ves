@@ -1,0 +1,18 @@
+{
+  "name": "rabochiy-ves",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Рабочий вес: трекер тренировок для зала",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
